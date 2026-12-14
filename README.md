@@ -1,7 +1,7 @@
 # 5_STAGE_OSCILLATOR
-## REG NUM :
-## NAME :
-## EXPERIMENT6.b Design a CMOS Five Stage Amplifier and find out the Transient and OP analysis.
+## REG NUM : 212226370006
+## NAME : SUBASHRI M
+## EXPERIMENT 6.b Design a CMOS Five Stage Amplifier and find out the Transient and OP analysis.
 
 ## Aim:To Design CMOS Five Stage Amplifier and Perform Transient and OP analysis.
 
@@ -48,6 +48,8 @@ Netlist and Run in the sIMulation window to start the Simulation.
 When simulation finishes,the DC,AC plots automatically will be poppedup along file.
 
 ## WAVFORM:
+<img width="1344" height="756" alt="WhatsApp Image 2026-12-14 at 13 45 34" src="https://github.com/user-attachments/assets/1edabe53-1fe6-4c5b-8b48-570459aad306" />
+
 
 ## Results:
 Design of CMOS Five Stage Amplifier Transient and OP analysisis performed.
